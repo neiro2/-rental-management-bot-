@@ -1,0 +1,14 @@
+# Telegram Bot Configuration
+TELEGRAM_BOT_TOKEN=your_telegram_bot_token_here
+ADMIN_USER_ID=your_admin_user_id_here
+
+# Database Configuration
+DATABASE_URL=postgresql://username:password@localhost:5432/rental_bot_db
+
+# WhatsApp Configuration (для будущего расширения)
+WHATSAPP_API_KEY=your_whatsapp_api_key_here
+WHATSAPP_PHONE_NUMBER=your_whatsapp_phone_number_here
+
+# App Configuration
+DEBUG=True
+LOG_LEVEL=INFO 
